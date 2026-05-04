@@ -1,0 +1,577 @@
+{
+  "source": "C:\\Users\\anson\\Desktop\\AIInfluencer\\intSkill\\data\\jnf_chan_enriched.json",
+  "post_count": 200,
+  "caption_count": 186,
+  "top_hashtags": [
+    [
+      "#hkig",
+      169
+    ],
+    [
+      "#hkgirl",
+      161
+    ],
+    [
+      "#ootd",
+      124
+    ],
+    [
+      "#style",
+      117
+    ],
+    [
+      "#igers",
+      115
+    ],
+    [
+      "#写真好",
+      105
+    ],
+    [
+      "#outfit",
+      100
+    ],
+    [
+      "#girl",
+      64
+    ],
+    [
+      "#hongkong",
+      61
+    ],
+    [
+      "#japan",
+      30
+    ],
+    [
+      "#tokyo",
+      23
+    ],
+    [
+      "#女子力",
+      19
+    ],
+    [
+      "#summer",
+      18
+    ],
+    [
+      "#コーデ",
+      17
+    ],
+    [
+      "#qoutes",
+      17
+    ],
+    [
+      "#iggirl",
+      17
+    ],
+    [
+      "#水着",
+      16
+    ],
+    [
+      "#被写体",
+      16
+    ],
+    [
+      "#bikini",
+      15
+    ],
+    [
+      "#東京",
+      15
+    ],
+    [
+      "#couple",
+      13
+    ],
+    [
+      "#自撮",
+      13
+    ],
+    [
+      "#日常",
+      13
+    ],
+    [
+      "#写真好きな人と繋がりたい",
+      12
+    ],
+    [
+      "#birthday",
+      12
+    ],
+    [
+      "#photography",
+      12
+    ],
+    [
+      "#travel",
+      11
+    ],
+    [
+      "#couplegoals",
+      11
+    ],
+    [
+      "#relationshipgoals",
+      11
+    ],
+    [
+      "#street",
+      11
+    ],
+    [
+      "#日焼",
+      11
+    ],
+    [
+      "#撮影",
+      11
+    ],
+    [
+      "#throwback",
+      10
+    ],
+    [
+      "#棉花糖與冬甩",
+      10
+    ],
+    [
+      "#sunset",
+      10
+    ],
+    [
+      "#夏",
+      10
+    ],
+    [
+      "#makeup",
+      10
+    ],
+    [
+      "#beach",
+      9
+    ],
+    [
+      "#海水浴",
+      9
+    ],
+    [
+      "#誕生日",
+      9
+    ],
+    [
+      "#harbour",
+      9
+    ],
+    [
+      "#hkcouple",
+      8
+    ],
+    [
+      "#冬",
+      8
+    ],
+    [
+      "#winter",
+      7
+    ],
+    [
+      "#snow",
+      7
+    ]
+  ],
+  "top_emoji": [
+    [
+      "🤍",
+      43
+    ],
+    [
+      "😂",
+      22
+    ],
+    [
+      "🔥",
+      19
+    ],
+    [
+      "🫡",
+      15
+    ],
+    [
+      "🙂",
+      14
+    ],
+    [
+      "🥹",
+      13
+    ],
+    [
+      "😂😂",
+      13
+    ],
+    [
+      "👅",
+      12
+    ],
+    [
+      "✨",
+      8
+    ],
+    [
+      "🔥🔥",
+      8
+    ],
+    [
+      "😗",
+      7
+    ],
+    [
+      "😂😂😂",
+      7
+    ],
+    [
+      "🥰",
+      7
+    ],
+    [
+      "☺️",
+      7
+    ],
+    [
+      "🤍🤍",
+      7
+    ],
+    [
+      "💦",
+      6
+    ],
+    [
+      "💨",
+      6
+    ],
+    [
+      "️",
+      6
+    ],
+    [
+      "💪🏻",
+      5
+    ],
+    [
+      "🫶🏻",
+      5
+    ]
+  ],
+  "languages": {
+    "zh": 185,
+    "ja": 180,
+    "en": 186
+  },
+  "visual_terms": [
+    [
+      "close-up",
+      121
+    ],
+    [
+      "street",
+      81
+    ],
+    [
+      "soft",
+      79
+    ],
+    [
+      "relaxed",
+      78
+    ],
+    [
+      "casual",
+      68
+    ],
+    [
+      "outdoor",
+      56
+    ],
+    [
+      "confident",
+      39
+    ],
+    [
+      "phone",
+      24
+    ],
+    [
+      "warm",
+      23
+    ],
+    [
+      "cafe",
+      21
+    ],
+    [
+      "restaurant",
+      14
+    ],
+    [
+      "night",
+      14
+    ],
+    [
+      "travel",
+      9
+    ],
+    [
+      "mirror",
+      8
+    ],
+    [
+      "beach",
+      8
+    ],
+    [
+      "full-body",
+      6
+    ],
+    [
+      "playful",
+      4
+    ],
+    [
+      "pool",
+      2
+    ]
+  ],
+  "settings": [
+    [
+      "street",
+      81
+    ],
+    [
+      "indoor",
+      47
+    ],
+    [
+      "city",
+      31
+    ],
+    [
+      "cafe",
+      21
+    ],
+    [
+      "outdoors",
+      18
+    ],
+    [
+      "restaurant",
+      14
+    ],
+    [
+      "beach",
+      8
+    ],
+    [
+      "bedroom",
+      5
+    ],
+    [
+      "hotel",
+      2
+    ],
+    [
+      "pool",
+      2
+    ],
+    [
+      "bathroom",
+      1
+    ]
+  ],
+  "vibes": [
+    [
+      "relaxed",
+      78
+    ],
+    [
+      "casual",
+      68
+    ],
+    [
+      "confident",
+      39
+    ],
+    [
+      "warm",
+      23
+    ],
+    [
+      "intimate",
+      13
+    ],
+    [
+      "summery",
+      7
+    ],
+    [
+      "playful",
+      4
+    ]
+  ],
+  "examples": [
+    {
+      "created_at": "2022-05-02",
+      "caption": "/\n起身望一望\n突然間過咗30K😗\n感謝你們 受寵若驚\n🤍🤍🤍🤍🤍🤍\n.\n#上年 #throwback #朝早六點落去游水 #之後返工\n#hkig #igers #hkgirl #bikini #style #pool\n#ビキニ #水着 #モデル #スタイル #プール\n#写真好きな人と繋がりたい #自撮り",
+      "hashtags": [
+        "#上年",
+        "#throwback",
+        "#朝早六點落去游水",
+        "#之後返工",
+        "#hkig",
+        "#igers",
+        "#hkgirl",
+        "#bikini",
+        "#style",
+        "#pool",
+        "#ビキニ",
+        "#水着"
+      ],
+      "image_summary": "A young individual with dark hair, wearing sunglasses perched on their head, looking towards the camera while holding a water bottle."
+    },
+    {
+      "created_at": "2026-04-20",
+      "caption": "Snap dump🦖📸🧡\n俾大家知道我仲會更新（笑）\n\nPost完先發現 唇膏都未搽🤓\n\n#hkig #hkgirl #hongkong #ootd #コーデ",
+      "hashtags": [
+        "#hkig",
+        "#hkgirl",
+        "#hongkong",
+        "#ootd",
+        "#コーデ"
+      ],
+      "image_summary": "A person with long, light brown hair, visible from the shoulders up, looking directly at the viewer."
+    },
+    {
+      "created_at": "2026-04-09",
+      "caption": "放電成功🦖✨\n有美食就有心情\n有心情就有good holiday\n\n碗仔攰 煎釀三寶 生菜魚肉\n焦糖脆脆芒果焦糖餅蜜糖乳酪\n🤍🩶🤍🩶🤍🩶🤍🩶🤍\n好彩5點出門口都趕得切 太陽未落山～\n\n#saikung #hkig #ootd #outfit #コーデ",
+      "hashtags": [
+        "#saikung",
+        "#hkig",
+        "#ootd",
+        "#outfit",
+        "#コーデ"
+      ],
+      "image_summary": "A young individual with long, dark brown hair styled in loose waves, looking directly at the viewer."
+    },
+    {
+      "created_at": "2026-03-30",
+      "caption": "Day off vibes (=ﾟωﾟ)ﾉ\n好耐好耐冇整過呢啲髮型🦖🦖\n1 or 4 ??\n\n想講呢件衫甩色 甩到傻\n甩到個身 全隻手都變咗灰色\n\n沖涼嘅時候 啲泡泡變咗黑色\n手洗件衫 成盆水黑到墨水咁😖\n個洗手盆都染晒色😖😖😖\n最後冇抌到件衫 因為着到好瘦🥹\n\n#ootd #hkig #コーデ #写真好きな人と繋がりたい #outfit",
+      "hashtags": [
+        "#ootd",
+        "#hkig",
+        "#コーデ",
+        "#写真好きな人と繋がりたい",
+        "#outfit"
+      ],
+      "image_summary": "A person wearing a newsboy cap, looking directly at the viewer."
+    },
+    {
+      "created_at": "2026-03-21",
+      "caption": "안녕🇰🇷やっぱり焼肉最高~~~\n皮膚超級乾😆\n燒肉超好味😆\n下次要賽車😆\n\n尾圖 human BBQ🔥\n完全冇為意 對鐵筷子掂住咗個爐\n一拎起 已經焫親 起咗兩個大水泡\n本身諗住唔喊 最後都係忍唔住喊咗（泣）\n最後要帶住一邊手襪食飯\n下次會小心啲(>﹏<)\n特此記錄。\n\n有冇人試過同我一樣😭\n\n#seoul #travel #ootd #hkig #고깃집",
+      "hashtags": [
+        "#seoul",
+        "#travel",
+        "#ootd",
+        "#hkig",
+        "#고깃집"
+      ],
+      "image_summary": "A young individual with medium-length, brown hair, featuring bangs swept across the forehead."
+    },
+    {
+      "created_at": "2026-03-13",
+      "caption": "First time in Korea🇰🇷\n快閃三日 使命必達\n又一個玩命系列🦧\n\n返早收工 直接搭飛機✈️\n兩點落機 即刻衝去行街\n朝早六點 汗蒸幕沖涼瞓覺\n九點起身 化妝衝去食意粉 行街 燒肉\n\n夜晚再去汗蒸\n好似完全冇離開過咁😂😂😂\n\n#korea #seoul #ootd #hkig #コーデ",
+      "hashtags": [
+        "#korea",
+        "#seoul",
+        "#ootd",
+        "#hkig",
+        "#コーデ"
+      ],
+      "image_summary": "A person with long, dark brown hair, styled with soft waves, is centered in the frame."
+    },
+    {
+      "created_at": "2026-03-04",
+      "caption": "Hi March👅\n\n有陽光嘅holiday 就係good holiday\n\n擺完呢個甫士 爭啲就chok親條腰（笑）\n\n#hongkong #taikwun #ootd #ブーツ #コーデ",
+      "hashtags": [
+        "#hongkong",
+        "#taikwun",
+        "#ootd",
+        "#ブーツ",
+        "#コーデ"
+      ],
+      "image_summary": "A young individual with long, brown hair, wearing a black hooded jacket."
+    },
+    {
+      "created_at": "2026-02-23",
+      "caption": "初四🍊🧧林村許願樹\n馬年行大運 掉橙攞個意頭 \n入去天后宮拜一拜 祈求平安\n買茶果 食玉子燒 都係重要嘅一環\n\n每年都嚟 細個同媽咪嚟\n大個就同朋友男朋友嚟🫂\n\n點知🔥第一掉就成功(尾圖)\n完全冇諗過一球入魂 \n今年有運行啦 yeah\n\n你哋掉咗幾多次成功?\n\n#林村 #過年 #hongkong #outfit #コーデ",
+      "hashtags": [
+        "#林村",
+        "#過年",
+        "#hongkong",
+        "#outfit",
+        "#コーデ"
+      ],
+      "image_summary": "A young individual with long, dark brown hair, centered in the frame, looking directly at the viewer."
+    },
+    {
+      "created_at": "2026-02-16",
+      "caption": "Birthday Win🩶\n今年簡簡單單🩶\n食餐飯 行吓 去吓洗手間\n同屋企人食飯 打吓機 同朋友聚吓\n\n最緊要係 我哋喺大家身邊💗\n\n#couple #birthday #boyfriend #カップル #コーデ",
+      "hashtags": [
+        "#couple",
+        "#birthday",
+        "#boyfriend",
+        "#カップル",
+        "#コーデ"
+      ],
+      "image_summary": "A young individual with dark hair, seated, looking directly at the viewer."
+    },
+    {
+      "created_at": "2026-02-11",
+      "caption": "Long time no see嘅腰線💦👅\n2026年最大嘅敵人就係姿勢唔正確🦧\n買咗瑜伽磚 希望自己可以成功開背（笑）\n\n尾圖 個熔岩流心黑松露餃🔥好出色\n\n#hkig #hkgirl #ootd #outfit #コーデ",
+      "hashtags": [
+        "#hkig",
+        "#hkgirl",
+        "#ootd",
+        "#outfit",
+        "#コーデ"
+      ],
+      "image_summary": "A young individual with long, dark brown hair styled in loose waves, looking directly at the viewer."
+    },
+    {
+      "created_at": "2026-01-21",
+      "caption": "Hi 2026🤍\n素敵な一年になりますように🤍\n\n隨手影了幾張\n就趕住去 食飯 浸溫泉\n完全忘記有tatami可以影\n\n古民家浸味真係好香～\n\n#japan #tatami #長野 #hkgirl #古民家",
+      "hashtags": [
+        "#japan",
+        "#tatami",
+        "#長野",
+        "#hkgirl",
+        "#古民家"
+      ],
+      "image_summary": "A person with long, dark brown hair, wearing a maroon beanie, looking towards the viewer."
+    },
+    {
+      "created_at": "2026-01-14",
+      "caption": "スノボーに行ってきた🏂\n第一次長野 第一次野沢\n感歎滿滿 大自然嘅景色\n全部餐廳都好好味😭🫶🏻\n\n每日嘅pattern♨️\n起身 滑雪 溫泉 食飯 瞓覺\n好想繼續練 滑到唔想走\n又要等下次雪季了～\n\n話說 最後係冇試到5km林間路線\n問咗工作人員同你哋 上yt做咗功課 \n條路應該真係相當窄\n坡度好少 ski可能會比較適合\n我呢啲beginner應該會成日kick喺度🥹\n\n希望下次換刅成功🔥\n\n已經期待下一次滑雪了🤍\n\n#snowboard #野沢温泉 #winter #snow #スノボー",
+      "hashtags": [
+        "#snowboard",
+        "#野沢温泉",
+        "#winter",
+        "#snow",
+        "#スノボー"
+      ],
+      "image_summary": "A person with long, dark brown hair, wearing ski goggles pushed up onto the forehead."
+    }
+  ]
+}

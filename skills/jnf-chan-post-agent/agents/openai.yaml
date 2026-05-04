@@ -1,0 +1,7 @@
+interface:
+  display_name: "jnf chan Post Agent"
+  short_description: "Create IG post ideas, image prompts, captions, and hashtags from the local jnf_chan style profile."
+  default_prompt: "Use $jnf-chan-post-agent to give me a post today with an image prompt, caption, and hashtags."
+
+policy:
+  allow_implicit_invocation: true
